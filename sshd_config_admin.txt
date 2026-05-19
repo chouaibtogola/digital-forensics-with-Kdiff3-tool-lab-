@@ -1,0 +1,8 @@
+# SSH Server Configuration
+
+Port 2222
+PermitRootLogin no
+PasswordAuthentication yes
+MaxAuthTries 3
+AllowUsers admin analyst securityteam
+LogLevel INFO
